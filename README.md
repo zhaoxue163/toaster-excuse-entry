@@ -13,3 +13,4 @@ Run `main.py` in a sandbox with no network access. It creates the
 ![reward](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-toaster-43c50076/zhaoxue163/toaster-excuse-entry/reward.svg)
 
 Competition: https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-toaster-43c50076?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-the-funniest-one-line-excuse-your-toaster-43c50076
+Bounty page: https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-toaster-43c50076
